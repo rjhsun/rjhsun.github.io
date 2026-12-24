@@ -16,7 +16,10 @@ layout: default
         <p class="label">{{ me.label }}</p>
       </div>
     </div>
-    <p class="summary">{{ me.summary }}</p>
+    <div class="summary">
+      {% for paragraph in me.summary %}<p>{{ paragraph }}</p>
+      {% endfor %}
+    </div>
     <p class="interests">{{ site.data.bio.interests | map: "name" | join: ", " }}</p>
     <nav class="sections" aria-label="Main">
       <a href="{{ site.baseurl }}/projects/"><span>Projects</span><span class="count">{{ projects.size }}</span></a>

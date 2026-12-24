@@ -178,6 +178,10 @@ a:hover {
   margin: var(--gap) 0 20px;
 }
 
+.intro .summary p + p {
+  margin-top: 12px;
+}
+
 .intro .label, .intro .interests {
   color: var(--muted);
   font-size: 15px;
