@@ -17,4 +17,9 @@ layout: default
     {% for item in publications %}<li><a href="{{ site.baseurl }}{{ item.url }}">{{ item.title }}</a></li>
     {% endfor %}
   </ul>
+  <h2>Resources</h2>
+  <ul>
+    {% for item in site.data.resources %}<li><a href="{{ site.baseurl }}{{ item.url }}">{{ item.title }}</a></li>
+    {% endfor %}
+  </ul>
 </main>

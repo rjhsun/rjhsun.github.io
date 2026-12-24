@@ -95,13 +95,13 @@ a:hover {
 }
 
 .brand {
-  gap: clamp(4px, 1.5vw, 12px);
-  font: 700 clamp(17px, 5.2vw, 28px) var(--heading);
+  gap: 12px;
+  font: 700 28px var(--heading);
   letter-spacing: -.02em;
 }
 
 .brand img {
-  height: clamp(24px, 8vw, 46px);
+  height: 46px;
   margin-left: -4px;
 }
 
@@ -129,9 +129,26 @@ a:hover {
   background: var(--accent);
 }
 
-@media (max-width: 379px) {
+/* Phones show the logo without the name. Screen readers still read the name. */
+
+@media (max-width: 559px) {
+  .brand img {
+    height: 36px;
+  }
+
+  .brand span {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+}
+
+@media (max-width: 419px) {
   .header-inner {
     padding-inline: 12px;
+  }
+
+  .brand img {
+    height: clamp(26px, 10vw - 6px, 36px);
   }
 
   .header nav a {
@@ -327,19 +344,8 @@ a:hover {
   object-fit: contain;
 }
 
-.project-title {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  margin: 12px 0 8px;
-  color: var(--muted);
-  font-size: 15px;
-}
-
 .project h2 {
-  margin: 0;
-  color: var(--ink);
+  margin: 12px 0 8px;
   font-size: 22px;
   font-weight: 600;
 }

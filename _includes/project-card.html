@@ -2,6 +2,6 @@
   {% if include.page.image %}
   <img{% if include.page.image_fit %} class="fit-{{ include.page.image_fit }}"{% endif %} loading="lazy" src="{{ site.baseurl }}/{{ include.page.image | replace_first: "images/", "images/cards/" }}" alt="">
   {% endif %}
-  <div class="project-title"><h2>{{ include.page.title }}</h2>{{ include.page.date | date: "%Y" }}</div>
+  <h2>{{ include.page.title }}</h2>
   <p>{{ include.page.summary }}</p>
 </a>

@@ -1,0 +1,14 @@
+---
+layout: default
+title: Resources
+---
+{% include header.html active="resources" %}
+{% assign items = site.data.resources | sort: "date" | reverse %}
+<main class="page">
+  <h1>Resources</h1>
+  <div class="projects">
+    {% for item in items %}
+    {% include project-card.html page=item %}
+    {% endfor %}
+  </div>
+</main>
