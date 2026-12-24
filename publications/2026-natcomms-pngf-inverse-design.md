@@ -10,6 +10,8 @@ labels:
 summary: Nature Communications 2026
 venue: Nature Communications
 authors: J.-H. Sun, M. Elsawaf, Y. Zheng, H.-C. Lin, C. W. Hsu, and C. Sideris
+image: images/ncomms-antenna.webp
+image_alt: Fabricated switched-beam antenna made with inverse design
 ---
 
 J.-H. Sun, M. Elsawaf, Y. Zheng, H.-C. Lin, C. W. Hsu, and C. Sideris, Nature Communications, vol. 17, article 2372, Feb. 2026.

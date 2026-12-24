@@ -10,6 +10,8 @@ labels:
 summary: ICEAA 2025
 venue: ICEAA
 authors: J.-H. Sun and C. Sideris
+image: images/iceaa-pngf.webp
+image_alt: PNGF reduces a full simulation to the design region and applies tile flips as low-rank updates
 ---
 
 J.-H. Sun and C. Sideris, International Conference on Electromagnetics in Advanced Applications (ICEAA), p. 850, Sep. 2025.

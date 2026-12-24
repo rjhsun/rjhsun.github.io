@@ -10,6 +10,9 @@ labels:
 summary: ISSCC 2024
 venue: IEEE ISSCC
 authors: J.-H. Sun, M. Rustom, T. D. Nguyen, J. Singh, P. Qin, and C. Sideris
+image: images/isscc-die.webp
+image_fit: contain
+image_alt: Die photo of the EPR spectrometer chip
 ---
 
 J.-H. Sun, M. Rustom, T. D. Nguyen, J. Singh, P. Qin, and C. Sideris, IEEE International Solid-State Circuits Conference (ISSCC), Feb 2024.

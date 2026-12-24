@@ -1,6 +1,6 @@
 <a class="publication" href="{{ site.baseurl }}{{ include.page.url }}">
   {% if include.page.image %}
-  <img loading="lazy" src="{{ site.baseurl }}/{{ include.page.image | replace_first: "images/", "images/cards/" }}" alt="">
+  <img{% if include.page.image_fit %} class="fit-{{ include.page.image_fit }}"{% endif %} loading="lazy" src="{{ site.baseurl }}/{{ include.page.image | replace_first: "images/", "images/cards/" }}" alt="">
   {% endif %}
   <div>
     <p class="venue">{{ include.page.venue | escape }}, {{ include.page.date | date: "%Y" }}</p>

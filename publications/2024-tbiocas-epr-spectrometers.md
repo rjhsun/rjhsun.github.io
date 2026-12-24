@@ -10,6 +10,8 @@ labels:
 summary: TBioCAS 2024
 venue: IEEE TBioCAS
 authors: J.-H. Sun, D. Wu, P. Qin, and C. Sideris
+image: images/tbiocas-system.webp
+image_alt: Portable EPR spectrometer connected to a laptop
 ---
 
 J.-H. Sun, D. Wu, P. Qin, and C. Sideris, IEEE Transactions on Biomedical Circuits and Systems, vol. 18, no. 6, pp. 1209-1219, Dec. 2024.

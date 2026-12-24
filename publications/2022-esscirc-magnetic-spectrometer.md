@@ -10,6 +10,9 @@ labels:
 summary: ESSCIRC 2022
 venue: IEEE ESSCIRC
 authors: J.-H. Sun, B. Ling, M. Kaiser, and C. Sideris
+image: images/esscirc-die.webp
+image_fit: contain
+image_alt: Die photo of the 2x2 magnetic spectrometer chip
 ---
 
 J.-H. Sun, B. Ling, M. Kaiser, and C. Sideris, IEEE European Solid State Circuits Conference (ESSCIRC), Sep. 2022.

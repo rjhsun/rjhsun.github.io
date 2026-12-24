@@ -12,6 +12,8 @@ labels:
 summary: JSSC 2025
 venue: IEEE JSSC
 authors: J.-H. Sun and C. Sideris
+image: images/jssc-coils.webp
+image_alt: Sensor inductors with free magnetic particles and with particles bound to an analyte
 ---
 
 J.-H. Sun and C. Sideris, IEEE Journal of Solid-State Circuits, vol. 60, no. 9, pp. 3164-3173, Sep. 2025.

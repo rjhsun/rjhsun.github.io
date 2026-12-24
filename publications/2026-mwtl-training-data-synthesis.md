@@ -12,6 +12,8 @@ labels:
 summary: MWTL 2026
 venue: IEEE MWTL
 authors: V. Chenna, J. Ho, J.-H. Sun, and C. Sideris
+image: images/mwtl-surrogate.webp
+image_alt: Pixelated antenna layouts feeding a neural network
 ---
 
 V. Chenna, J. Ho, J.-H. Sun, and C. Sideris, IEEE Microwave and Wireless Technology Letters, vol. 36, no. 6, pp. 838-841, Jun. 2026.

@@ -298,11 +298,10 @@ a:hover {
 .project img {
   width: 100%;
   aspect-ratio: 3 / 2;
-  border: 1px solid #d9dbdf;
   object-fit: cover;
 }
 
-.project .fit-contain {
+.project .fit-contain, .publication .fit-contain {
   object-fit: contain;
 }
 
@@ -337,8 +336,8 @@ a:hover {
 .publication img {
   flex: none;
   align-self: flex-start;
-  width: clamp(96px, 26%, 200px);
-  aspect-ratio: 16 / 10;
+  width: clamp(112px, 26%, 220px);
+  aspect-ratio: 3 / 2;
   object-fit: cover;
 }
 
