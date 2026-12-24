@@ -7,8 +7,8 @@ permalink: projects/3d-printing
 # All dates must be YYYY-MM-DD format!
 date: 2017-01-07
 labels:
-  - PCB Design
-summary: 
+  - 3D Printing
+summary: My 3D prints
 ---
 
 Check out my [Thingiverse](https://www.thingiverse.com/electronictoast)!

@@ -5,6 +5,6 @@
   <div>
     <p class="venue">{{ include.page.venue | escape }}, {{ include.page.date | date: "%Y" }}</p>
     <h2>{{ include.page.title }}</h2>
-    <p class="authors">{{ include.page.authors | escape }}</p>
+    <p class="authors">{{ include.page.authors | escape | replace: "J.-H. Sun", "<strong>J.-H. Sun</strong>" }}</p>
   </div>
 </a>

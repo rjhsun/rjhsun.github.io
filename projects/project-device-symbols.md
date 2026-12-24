@@ -12,7 +12,7 @@ labels:
 summary: A KiCad symbol library with generic symbols for transistors, logic gates, etc.
 ---
 
-<img class="side" src="{{ site.baseurl }}/images/fulladder.png" width="1102" height="472" alt="Full adder schematic drawn with the library">
+<img src="{{ site.baseurl }}/images/fulladder.png" width="1102" height="472" alt="Full adder schematic drawn with the library">
 
 KiCad is a fantastic piece of software, a wholly free and open source, full-featured PCB EDA suite (aside from certain features like panelization...).
 
