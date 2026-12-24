@@ -1,1 +1,9 @@
-<!-- if you want a global header, put the code here. -->
+<header class="header">
+  <div class="header-inner">
+    <a class="brand" href="{{ site.baseurl }}/"><img src="{{ site.data.bio.basics.picture }}" alt="">{{ site.data.bio.basics.name }}</a>
+    <nav aria-label="Main">
+      <a href="{{ site.baseurl }}/projects/"{% if include.active == "projects" %} class="active"{% endif %}>Projects</a>
+      <a href="{{ site.baseurl }}/publications/"{% if include.active == "publications" %} class="active"{% endif %}>Publications</a>
+    </nav>
+  </div>
+</header>

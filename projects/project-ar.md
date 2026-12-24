@@ -11,11 +11,11 @@ labels:
 summary: A proof-of-concept for an open-source AR headset
 ---
 
-<img class="ui medium right floated image" src="{{ site.baseurl }}/images/ar.webp">
+<img class="side" src="{{ site.baseurl }}/images/ar.webp" width="1600" height="1127" alt="Headset cables, battery pack and keypad">
 
 This is a proof-of-concept of a wearable computer that doubles as an electronic vision-enhancing aid, powered by a Raspberry Pi and a 3D-printed transparent screen. 
 
 I seek to turn this prototype into a lightweight, robust, and easy-to-use open-source project that, aside from being an awesome wearable computer for under $100, can also benefit those with visual impairments that are uncorrectable by surgery.
 
-<img loading="lazy" class="ui centered image" src="{{ site.baseurl }}/images/ar-display.webp">
+<img loading="lazy" src="{{ site.baseurl }}/images/ar-display.webp" width="1334" height="750" alt="Transparent display mounted on a glasses frame">
 

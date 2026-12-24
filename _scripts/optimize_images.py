@@ -26,10 +26,10 @@ EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp"}
 
 PAGE_SIZE = 1600
 CARD_SIZE = 800
-BACKGROUND_SIZE = 1920
+BACKGROUND_SIZES = [1920, 1280, 800]
 QUALITY = 80
 MIN_SAVING = 0.10  # Keep the original file unless WebP saves at least this much.
-SETTINGS = [PAGE_SIZE, CARD_SIZE, BACKGROUND_SIZE, QUALITY, MIN_SAVING]
+SETTINGS = [PAGE_SIZE, CARD_SIZE, BACKGROUND_SIZES, QUALITY, MIN_SAVING]
 
 
 def load(path):
@@ -58,15 +58,19 @@ def encode(image, size):
 
 def convert(path, background):
     """Write the optimized files. Return their paths relative to images/."""
-    original = path.read_bytes()
     image = load(path)
-    data = encode(image, BACKGROUND_SIZE if background else PAGE_SIZE)
-    keep = len(data) > len(original) * (1 - MIN_SAVING)
-    name = path.name if keep else path.stem + ".webp"
-    outputs = {name: original if keep else data}
-    if not background:
+    if background:
+        # The largest size has the plain name. The others end in their size.
+        outputs = {path.stem + ("" if size == BACKGROUND_SIZES[0] else f"-{size}") + ".webp":
+                   encode(image, size) for size in BACKGROUND_SIZES}
+    else:
+        original = path.read_bytes()
+        data = encode(image, PAGE_SIZE)
+        keep = len(data) > len(original) * (1 - MIN_SAVING)
+        name = path.name if keep else path.stem + ".webp"
         # Cards share the page image's file name, so templates can derive the path.
-        outputs[f"cards/{name}"] = original if keep else encode(image, CARD_SIZE)
+        outputs = {name: original if keep else data,
+                   f"cards/{name}": original if keep else encode(image, CARD_SIZE)}
     for relative, content in outputs.items():
         target = IMAGES / relative
         target.parent.mkdir(parents=True, exist_ok=True)

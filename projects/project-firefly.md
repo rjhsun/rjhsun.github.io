@@ -2,6 +2,7 @@
 layout: project
 type: project
 image: images/firefly_front_crop.webp
+image_fit: contain
 title: Firefly
 permalink: projects/firefly
 # All dates must be YYYY-MM-DD format!
@@ -19,14 +20,13 @@ But I suppose that not many of these folks have had the opportunity to work dire
 
 This is why I created [Firefly](https://github.com/ElectronicToast/FireFly), an open-source, Arduino-compatible ATmega8 target board. 
 
-<img class="ui image" src="{{ site.baseurl }}/images/firefly_front_crop.webp">
+<img src="{{ site.baseurl }}/images/firefly_front_crop.webp" width="1600" height="536" alt="Front of the Firefly board">
 
 I have had the opportunity to take the digital electronics core class at Caltech, where microprocessor systems were taught from the ground up - from logic gates to counters to ALU design to [CPU emulators](https://github.com/ElectronicToast/Caltech10CPU). After that, we developed [AVR-based systems](https://github.com/ElectronicToast/BinarioBoard) while aware of the underlying logic, such as what makes Arduino `digitalWrite(ledPin)` turn on an LED and `Servo.write()` output a PWM signal. 
 
 I created Firefly in order to have a tool for learning more about embedded systems development while sharpening my design skills.
 
-<img loading="lazy" class="ui image" src="{{ site.baseurl }}/images/firefly.webp">
-<br/>
+<img loading="lazy" src="{{ site.baseurl }}/images/firefly.webp" width="1600" height="506" alt="Firefly board">
 
-Source: <a href="https://github.com/ElectronicToast/firefly"><i class="large github icon"></i>ElectronicToast/firefly</a>
+Source: <a href="https://github.com/ElectronicToast/firefly">ElectronicToast/firefly</a>
 

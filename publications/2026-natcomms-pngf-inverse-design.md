@@ -20,4 +20,4 @@ The **Precomputed Numerical Green Function (PNGF) method** accelerates electroma
 
 The method is demonstrated on a broadband substrate antenna, a reconfigurable switched-beam antenna, and a compact microstrip-to-substrate-integrated-waveguide transition. Fabricated devices validate the predicted responses. The PNGF technique reaches speeds up to **16,000 times** faster compared to conventional solver-based optimization, bringing designs that previously required days or weeks to synthesize within reach on much shorter timescales without the training required for deep-learning models.
 
-Source: <a href="https://www.nature.com/articles/s41467-026-69477-y"><i class="large server icon"></i>Nature Communications</a>
+Source: <a href="https://www.nature.com/articles/s41467-026-69477-y">Nature Communications</a>

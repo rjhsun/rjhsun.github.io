@@ -12,7 +12,7 @@ labels:
 summary: A controller board for WS2811-based individually-addressable LED strips with an Arduino Nano.
 ---
 
-<img class="ui medium right floated rounded image" src="{{ site.baseurl }}/images/bifrost.webp">
+<img class="side" src="{{ site.baseurl }}/images/bifrost.webp" width="1600" height="1200" alt="Bifrost LED controller board">
 
 I am a devotee of aesthetics. 
 
@@ -22,9 +22,7 @@ After a year of messing around with LED strips, I decided to make a PCB for a pe
 
 This is a demonstration of a music reactive flame effect on a pair of LED strips. 
 
-<div class="ui embed" data-source="youtube" data-id="sCmf3V_FEFw" >
-</div>
-<br/>
+<iframe src="https://www.youtube-nocookie.com/embed/sCmf3V_FEFw" title="Bifrost music reactive flame effect" loading="lazy" allowfullscreen></iframe>
 
-Source: <a href="https://github.com/ElectronicToast/bifrost"><i class="large github icon"></i>ElectronicToast/bifrost</a>
+Source: <a href="https://github.com/ElectronicToast/bifrost">ElectronicToast/bifrost</a>
 

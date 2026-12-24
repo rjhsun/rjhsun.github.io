@@ -1,5 +1,13 @@
 ---
 layout: publications
+title: Publications
 ---
-
-{% include {{ site.theme-publications }} %}
+{% assign items = site.pages | where: "type", "publication" | sort: "date" | reverse %}
+<main class="page">
+  <h1>Publications</h1>
+  <div class="publications">
+    {% for item in items %}{% unless item.draft %}
+    {% include publication-card.html page=item %}
+    {% endunless %}{% endfor %}
+  </div>
+</main>

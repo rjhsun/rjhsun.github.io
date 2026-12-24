@@ -22,4 +22,4 @@ Magnetic nanoparticle labels are a promising approach for compact, inexpensive, 
 
 This work presents a drift-compensation approach based on **concurrent dual-frequency oscillators**. The two concurrent sensing frequencies allow drift to be tracked during the measurement. The approach supports frequency-sweep spectroscopy and **single-step, wash-free assays** in a standard CMOS package, enabling low-power magnetic biosensing for practical point-of-care diagnostics.
 
-Source: <a href="https://ieeexplore.ieee.org/document/10909523/"><i class="large server icon"></i>IEEE Xplore</a>
+Source: <a href="https://ieeexplore.ieee.org/document/10909523/">IEEE Xplore</a>

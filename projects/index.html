@@ -1,5 +1,13 @@
 ---
 layout: projects
+title: Projects
 ---
-
-{% include {{ site.theme-projects }} %}
+{% assign items = site.pages | where: "type", "project" | sort: "date" | reverse %}
+<main class="page">
+  <h1>Projects</h1>
+  <div class="projects">
+    {% for item in items %}{% unless item.draft %}
+    {% include project-card.html page=item %}
+    {% endunless %}{% endfor %}
+  </div>
+</main>

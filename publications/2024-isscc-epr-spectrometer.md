@@ -20,4 +20,4 @@ Electron paramagnetic resonance (EPR) is a powerful spectroscopic technique for 
 
 In this work, a **14GHz spectrometer IC** is presented that realizes, for the first time, pulse EPR spectroscopy on a highly integrated and low-power platform with **on-chip multi-pulse sequencing**. A **direct-conversion subharmonic architecture** is introduced, enabling a voltage-controlled oscillator to be used as a flexible on-chip sensing cell and providing direct detection of the transverse magnetization after pulses.
 
-Source: <a href="https://ieeexplore.ieee.org/document/10454384/"><i class="large server icon"></i>IEEE Xplore</a>
+Source: <a href="https://ieeexplore.ieee.org/document/10454384/">IEEE Xplore</a>

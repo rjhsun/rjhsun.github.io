@@ -1,5 +1,27 @@
 ---
 layout: default
 ---
-
-{% include {{ site.theme-home }} %}
+{% assign me = site.data.bio.basics %}
+{% assign projects = site.pages | where: "type", "project" | where_exp: "item", "item.draft != true" %}
+{% assign publications = site.pages | where: "type", "publication" | where_exp: "item", "item.draft != true" %}
+<div class="home">
+  <div class="home-photo">
+    <img src="{{ site.baseurl }}/images/background5.webp" srcset="{{ site.baseurl }}/images/background5-800.webp 800w, {{ site.baseurl }}/images/background5-1280.webp 1280w, {{ site.baseurl }}/images/background5.webp 1920w" sizes="(min-width: 760px) max(48vw, 134vh), 100vw" alt="Close-up of circuit boards">
+  </div>
+  <main class="intro">
+    <div class="intro-name">
+      <img src="{{ me.picture }}" alt="">
+      <div>
+        <h1>{{ me.name }}</h1>
+        <p class="label">{{ me.label }}</p>
+      </div>
+    </div>
+    <p class="summary">{{ me.summary }}</p>
+    <p class="interests">{{ site.data.bio.interests | map: "name" | join: ", " }}</p>
+    <nav class="sections" aria-label="Main">
+      <a href="{{ site.baseurl }}/projects/"><span>Projects</span><span class="count">{{ projects.size }}</span></a>
+      <a href="{{ site.baseurl }}/publications/"><span>Publications</span><span class="count">{{ publications.size }}</span></a>
+    </nav>
+    {% include contact.html %}
+  </main>
+</div>

@@ -20,4 +20,4 @@ This work presents an integrated electron paramagnetic resonance (EPR) spectrome
 
 The 65nm CMOS prototype contains **two independent sensing cells** and is integrated into a portable system that is powered and controlled through USB. Experiments include free induction decay, inversion recovery, Hahn echoes, stimulated echoes, and CW spectroscopy. The demonstrated tuning range of **12.8-14.9GHz** and **CW sensor power as low as 2.1mW** highlight its suitability for compact yet highly-sensitive EPR-based sensors.
 
-Source: <a href="https://ieeexplore.ieee.org/document/10684838/"><i class="large server icon"></i>IEEE Xplore</a>
+Source: <a href="https://ieeexplore.ieee.org/document/10684838/">IEEE Xplore</a>

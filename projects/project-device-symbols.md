@@ -2,6 +2,7 @@
 layout: project
 type: project
 image: images/fulladder.png
+image_fit: contain
 title: KiCad Device Symbols
 permalink: projects/device-symbols
 # All dates must be YYYY-MM-DD format!
@@ -11,7 +12,7 @@ labels:
 summary: A KiCad symbol library with generic symbols for transistors, logic gates, etc.
 ---
 
-<img class="ui medium right floated rounded image" src="{{ site.baseurl }}/images/fulladder.png">
+<img class="side" src="{{ site.baseurl }}/images/fulladder.png" width="1102" height="472" alt="Full adder schematic drawn with the library">
 
 KiCad is a fantastic piece of software, a wholly free and open source, full-featured PCB EDA suite (aside from certain features like panelization...).
 
@@ -19,8 +20,7 @@ KiCad is a fantastic piece of software, a wholly free and open source, full-feat
  
  This library has been useful for me in drawing schematics and other documentation for homework assignments and projects, such as this differential operational transconductance amplifier (OTA) design for the analog / mixed-signal IC design course at USC.
 
-<img loading="lazy" class="ui image" src="{{ site.baseurl }}/images/ota.webp">
-<br/>
+<img loading="lazy" src="{{ site.baseurl }}/images/ota.webp" width="1600" height="1011" alt="Transconductance amplifier schematic">
 
-Source: <a href="https://github.com/ElectronicToast/device-symbols"><i class="large github icon"></i>ElectronicToast/device-symbols</a>
+Source: <a href="https://github.com/ElectronicToast/device-symbols">ElectronicToast/device-symbols</a>
 

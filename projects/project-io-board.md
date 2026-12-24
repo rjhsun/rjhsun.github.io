@@ -15,7 +15,7 @@ summary: A STM32F4-based board designed for the second generation Caltech Formul
 
 I was involved in [Formula SAE at Caltech](http://fsae.caltech.edu/) while I was at Caltech, designing major subsystem components for the low voltage electrical system of our vehicle.
 
-<img class="ui image" src="{{ site.baseurl }}/images/io_board_v2.webp">
+<img src="{{ site.baseurl }}/images/io_board_v2.webp" width="1600" height="1194" alt="I/O Board from 2018">
 
 This is our I/O Board from 2018, a STM32F4-based microprocessor system that reads analog input from the pedals of the vehicle and a current sensor on the motor, asserts fault conditions, and communicates with the rest of the low voltage system through CANBus. 
 

@@ -20,4 +20,4 @@ Electromagnetic inverse design typically requires repeated simulations of an ent
 
 The unchanged surroundings are encoded in a numerical Green function matrix, leaving a linear system whose unknowns cover **only the region being optimized**. Combined with direct binary search, the method makes objective-function evaluation **scale linearly with the optimization region size**. This approach enables rapid design without a previously generated simulation dataset or a trained surrogate model.
 
-Source: <a href="https://ieeexplore.ieee.org/document/11306110/"><i class="large server icon"></i>IEEE Xplore</a>
+Source: <a href="https://ieeexplore.ieee.org/document/11306110/">IEEE Xplore</a>

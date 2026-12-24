@@ -22,4 +22,4 @@ Training deep-learning surrogate models for electromagnetic inverse design requi
 
 A proof-of-concept deep-learning model predicts the performance of pixelated metallic antennas on dielectric substrates. The training dataset, with **six million full-wave simulations**, was generated **more than 3,600 times faster** compared to the time required with Ansys HFSS. Because the simulations include the substrate directly, the model does not require transfer learning from free-space data, unlike prior approaches.
 
-Source: <a href="https://ieeexplore.ieee.org/document/11468365/"><i class="large server icon"></i>IEEE Xplore</a>
+Source: <a href="https://ieeexplore.ieee.org/document/11468365/">IEEE Xplore</a>

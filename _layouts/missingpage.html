@@ -1,27 +1,20 @@
 ---
 layout: default
 ---
-
-{% include menubar.html active="" %}
-
-<div style="padding-top: 20px" class="ui container ">
+{% include header.html %}
+{% assign projects = site.pages | where: "type", "project" | sort: "title" %}
+{% assign publications = site.pages | where: "type", "publication" | sort: "date" | reverse %}
+<main class="page article">
+  <h1>Page not found</h1>
   <p>I'm sorry, that URL could not be found. Perhaps you were looking for one of the following:</p>
-
-  <h3>Projects</h3>
+  <h2>Projects</h2>
   <ul>
-    {% assign project_pages = site.pages | where: "type", "project" | sort: "title" %}
-    {% for page in project_pages %}
-    <li><a href="{{ site.baseurl }}{{ page.url }}">{{ page.title }}</a></li>
+    {% for item in projects %}<li><a href="{{ site.baseurl }}{{ item.url }}">{{ item.title }}</a></li>
     {% endfor %}
   </ul>
-  
-    <h3>Publications</h3>
+  <h2>Publications</h2>
   <ul>
-    {% assign publication_pages = site.pages | where: "type", "publication" | sort: "date" | reverse %}
-    {% for page in publication_pages %}
-      <li><a href="{{ site.baseurl }}{{ page.url }}">{{ page.title }}</a></li>
+    {% for item in publications %}<li><a href="{{ site.baseurl }}{{ item.url }}">{{ item.title }}</a></li>
     {% endfor %}
   </ul>
-
-</div>
-
+</main>
