@@ -10,7 +10,7 @@ labels:
   - Embedded Systems
   - PCB Design
   - STM32F4
-summary: A STM32F4-based board designed for the second generation Caltech Formula SAE electric vehicle.
+summary: STM32F4-based board for Caltech Formula SAE electric vehicle.
 ---
 
 I was involved in [Formula SAE at Caltech](https://fsae.caltech.edu/) while I was at Caltech, designing major subsystem components for the low voltage electrical system of our vehicle.
@@ -22,4 +22,3 @@ This is our I/O Board from 2018, a STM32F4-based microprocessor system that read
 I designed the non-programmable fault hardware that interrupts power to the motors in the event that one of the more stringent fault conditions in FSAE occurs - if the motor current is high and the brake is pressed hard. In addition, I wrote firmware for reading the analog inputs and determining if the inputs constitute a fault.
 
 As an alum of the Caltech FSAE team, I attend design reviews and provide feedback on new generations of hardware designs for the electric vehicle.
-

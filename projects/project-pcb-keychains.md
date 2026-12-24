@@ -9,7 +9,7 @@ date: 2020-02-06
 labels:
   - PCB Design
   - AVR
-summary: Some simple keychains made out of PCBs.
+summary: Simple keychains made out of PCBs.
 ---
 
 <img class="side" src="{{ site.baseurl }}/images/keychains.webp" width="1600" height="1200" alt="Six round PCB keychains">
@@ -20,5 +20,4 @@ Someone then gave me an idea: add programmable LEDs. So I designed [RuddBlink](h
 
 <img class="narrow" loading="lazy" src="{{ site.baseurl }}/images/ruddblink-back.webp" width="1600" height="1200" alt="Back of a RuddBlink keychain">
 
-The keychain is coin cell powered and shockingly waterproof - I have a friend who washed theirs in the laundry and found it still working afterward. I graduated Caltech before I found the time to make a more capable version (perhaps with an STM32F0 and RGB LEDs).
-
+The keychain is coin cell powered and shockingly waterproof. I have a friend who washed theirs in the laundry and found it still working afterward. Though, I ended up graduating before I found the time to make a more capable version (perhaps with an STM32F0 and RGB LEDs).

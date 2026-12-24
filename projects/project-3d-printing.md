@@ -12,4 +12,3 @@ summary: My 3D prints
 ---
 
 Check out my [Thingiverse](https://www.thingiverse.com/electronictoast)!
-
