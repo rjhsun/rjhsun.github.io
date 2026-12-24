@@ -16,7 +16,7 @@ summary: Some simple keychains made out of PCBs.
 
 Back when I was at Caltech, I designed PCB keychains for several of the [student residences (Houses)](https://en.wikipedia.org/wiki/House_System_at_the_California_Institute_of_Technology), taking advantage of the extremely low cost of basic PCB fabrication in this day and age. These (top row) were simply boards with no components, with the logos of the Houses in exposed copper and silkscreen. 
 
-Someone then gave me an idea: add programmable LEDs. So I designed [RuddBlink](https://github.com/ElectronicToast/ruddblink) (bottom row), which features an ATtiny85 MCU and eight LEDs on the same form factor. This was my first foray into bare metal programming outside of coursework; I wrote the [firmware](https://github.com/ElectronicToast/tinyblinkware) in C and established a cross-platform toolchain for updating the code. 
+Someone then gave me an idea: add programmable LEDs. So I designed [RuddBlink](https://github.com/rjhsun/ruddblink) (bottom row), which features an ATtiny85 MCU and eight LEDs on the same form factor. This was my first foray into bare metal programming outside of coursework; I wrote the [firmware](https://github.com/rjhsun/tinyblinkware) in C and established a cross-platform toolchain for updating the code. 
 
 <img class="narrow" loading="lazy" src="{{ site.baseurl }}/images/ruddblink-back.webp" width="1600" height="1200" alt="Back of a RuddBlink keychain">
 

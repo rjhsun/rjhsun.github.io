@@ -20,5 +20,5 @@ For the Experimental Projects in Electronic Circuits (EE 91) course at Caltech, 
 
 Two pairs of ultrasonic transducers became a pair of ultrasonic sensors through an oscillator and a pair of sense amplifier circuits. A hardware PID controller implementation would compare the received sensor levels and adjust motor power to steer the robot away from obstacles.
 
-Source: <a href="https://github.com/ElectronicToast/ee91">ElectronicToast/ee91</a>
+Source: <a href="https://github.com/rjhsun/ee91">rjhsun/ee91</a>
 

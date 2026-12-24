@@ -13,7 +13,7 @@ labels:
 summary: A STM32F4-based board designed for the second generation Caltech Formula SAE electric vehicle.
 ---
 
-I was involved in [Formula SAE at Caltech](http://fsae.caltech.edu/) while I was at Caltech, designing major subsystem components for the low voltage electrical system of our vehicle.
+I was involved in [Formula SAE at Caltech](https://fsae.caltech.edu/) while I was at Caltech, designing major subsystem components for the low voltage electrical system of our vehicle.
 
 <img src="{{ site.baseurl }}/images/io_board_v2.webp" width="1600" height="1194" alt="I/O Board from 2018">
 

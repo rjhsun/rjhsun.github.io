@@ -19,7 +19,7 @@ Build an analog function generator.
 
 That was the task for the Analog Electronics Project Laboratory (EE 90) course at Caltech for Spring 2019.
 
-Aside from several minimum requirements - sine, square, and triangle waves over a minimum frequency range and with adjustable output amplitude - with the stipulation of no digital components in the signal path, I was pretty much given free rein. Other students produced designs that bristled with features or emphasized the accuracy of the signals. I created [Triumph](https://github.com/ElectronicToast/triumph) - an open source function generator that seeks to achieve the perfect balance between functionality, performance, and aesthetics.
+Aside from several minimum requirements - sine, square, and triangle waves over a minimum frequency range and with adjustable output amplitude - with the stipulation of no digital components in the signal path, I was pretty much given free rein. Other students produced designs that bristled with features or emphasized the accuracy of the signals. I created [Triumph](https://github.com/rjhsun/triumph) - an open source function generator that seeks to achieve the perfect balance between functionality, performance, and aesthetics.
 
 <img loading="lazy" src="{{ site.baseurl }}/images/triumph-in.webp" width="1600" height="1200" alt="Inside the Triumph function generator">
 
@@ -27,5 +27,5 @@ The base function generator circuitry consists of just four opamps, one comparat
 
 I designed the enclosure in SolidWorks and produced it over the course of three days of fiddling around with laser cutter settings in the Caltech machine shop. White paint - regular old acrylic paint - does wonders when painted into engravings on black acrylic sheets.
 
-Source: <a href="https://github.com/ElectronicToast/triumph">ElectronicToast/triumph</a>
+Source: <a href="https://github.com/rjhsun/triumph">rjhsun/triumph</a>
 

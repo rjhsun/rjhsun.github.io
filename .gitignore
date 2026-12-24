@@ -8,3 +8,15 @@ _site
 .DS_Store
 Thumbs.db
 ehthumbs.db
+
+# dependencies and temporary files
+.bundle
+vendor
+__pycache__
+
+# private
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
