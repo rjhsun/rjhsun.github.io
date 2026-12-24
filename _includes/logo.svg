@@ -1,0 +1,15 @@
+<g stroke="currentColor" stroke-width="14">
+  <path d="M144 336H413M413 464H320V560L928 784V880M848 400H1136M928 400V496L320 720V816H413M144 944H413M848 880H1136"/>
+</g>
+<g fill="currentColor">
+  <circle cx="144" cy="336" r="23"/><circle cx="144" cy="944" r="23"/>
+  <circle cx="1136" cy="400" r="23"/><circle cx="1136" cy="880" r="23"/>
+  <circle cx="928" cy="400" r="19.5"/><circle cx="928" cy="880" r="19.5"/>
+</g>
+<g stroke="{{ site.accent }}">
+  {% for y in (0..1) %}<g transform="translate(0 {{ y | times: 480 }})">
+    <path stroke-width="20" d="M741 398C711 332 652 282 575 282H467A204 204 0 0 1 467 518H575C652 518 711 468 741 402"/>
+    <path stroke-width="14" d="M413 336H497M413 464H497M794 400H848"/>
+    <circle stroke-width="13" cx="767" cy="400" r="25.5"/>
+  </g>{% endfor %}
+</g>

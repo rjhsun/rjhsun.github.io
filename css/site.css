@@ -2,8 +2,6 @@
   --ink: #17181a;
   --muted: #55585e;
   --line: #c9ccd1;
-  --accent: #fb8f00;
-  --accent-ink: #914f00;
   --heading: "Space Grotesk", system-ui, sans-serif;
 }
 
@@ -45,7 +43,7 @@ img {
 }
 
 a {
-  color: var(--accent-ink);
+  color: var(--accent);
 }
 
 a:hover {
@@ -53,17 +51,12 @@ a:hover {
 }
 
 :focus-visible {
-  outline: 3px solid var(--accent-ink);
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
 
-/* Crop the blank margins above and below the logo drawing. */
-
-.brand img, .intro-name img {
+.brand svg, .intro-name svg {
   flex: none;
-  width: auto;
-  aspect-ratio: 1280 / 736;
-  object-fit: cover;
 }
 
 /* Header */
@@ -100,7 +93,7 @@ a:hover {
   letter-spacing: -.02em;
 }
 
-.brand img {
+.brand svg {
   height: 46px;
   margin-left: -4px;
 }
@@ -127,12 +120,13 @@ a:hover {
 
 .header nav .active {
   background: var(--accent);
+  color: #fff;
 }
 
 /* Phones show the logo without the name. Screen readers still read the name. */
 
 @media (max-width: 559px) {
-  .brand img {
+  .brand svg {
     height: 36px;
   }
 
@@ -147,7 +141,7 @@ a:hover {
     padding-inline: 12px;
   }
 
-  .brand img {
+  .brand svg {
     height: clamp(26px, 10vw - 6px, 36px);
   }
 
@@ -189,7 +183,7 @@ a:hover {
   gap: 16px;
 }
 
-.intro-name img {
+.intro-name svg {
   height: clamp(54px, 18vw, 70px);
   margin-inline: -10px;
 }
@@ -247,6 +241,7 @@ a:hover {
   padding: 0 10px;
   border-radius: 16px;
   background: var(--accent);
+  color: #fff;
   font-size: 17px;
   line-height: 32px;
   text-align: center;
@@ -291,7 +286,7 @@ a:hover {
     gap: 24px;
   }
 
-  .intro-name img {
+  .intro-name svg {
     height: 92px;
   }
 
@@ -377,7 +372,7 @@ a:hover {
 }
 
 .venue {
-  color: var(--accent-ink);
+  color: var(--accent);
   font-size: 14px;
   font-weight: 600;
 }

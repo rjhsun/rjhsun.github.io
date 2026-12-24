@@ -1,6 +1,6 @@
 <header class="header">
   <div class="header-inner">
-    <a class="brand" href="{{ site.baseurl }}/"><img src="{{ site.data.bio.basics.picture }}" alt=""><span>{{ site.data.bio.basics.name }}</span></a>
+    <a class="brand" href="{{ site.baseurl }}/"><svg viewBox="0 272 1280 736" fill="none" aria-hidden="true">{% include logo.svg %}</svg><span>{{ site.data.bio.basics.name }}</span></a>
     <nav aria-label="Main">
       <a href="{{ site.baseurl }}/projects/"{% if include.active == "projects" %} class="active"{% endif %}>Projects</a>
       <a href="{{ site.baseurl }}/publications/"{% if include.active == "publications" %} class="active"{% endif %}>Publications</a>
