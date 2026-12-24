@@ -1,16 +1,17 @@
-# frozen_string_literal: true
-
 source "https://rubygems.org"
 
-git_source(:github) {|repo_name| "https://github.com/#{repo_name}" }
+# Match the versions GitHub Pages uses to build the live site.
+# See https://pages.github.com/versions
+gem "jekyll", "3.10.0"
+gem "jekyll-sass-converter", "1.5.2"
+gem "kramdown", "2.4.0"
+gem "kramdown-parser-gfm", "1.1.0"
+gem "liquid", "4.0.4"
+gem "rouge", "3.30.0"
 
-# gem "rails"
-
-gem "jekyll", "~> 4.2"
-
-# Jekyll 4.2 and its dependencies need these explicitly on Ruby 3.4.
-gem "base64", "~> 0.2"
-gem "bigdecimal", "~> 3.1"
-gem "csv", "~> 3.3"
-
-gem "webrick", "~> 1.8"
+# Ruby 3.4 no longer loads these by default.
+gem "base64"
+gem "bigdecimal"
+gem "csv"
+gem "logger"
+gem "webrick"

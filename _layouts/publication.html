@@ -1,0 +1,11 @@
+---
+layout: publications
+---
+
+<div style="margin-top: 20px; margin-bottom: 20px" class="ui text container">
+  <h1>{{ page.title }}</h1>
+  {% if page.image %}
+  <img class="ui centered rounded image" style="margin-bottom: 20px" src="{{ site.baseurl }}/{{ page.image }}" alt="Graphical abstract">
+  {% endif %}
+  {{ content }}
+</div>

@@ -3,7 +3,7 @@
 <div class="card">
   {% if include.page.image %}
     <div class="image">
-      <img src="{{ site.baseurl }}/{{ include.page.image }}">
+      <img loading="lazy" src="{{ site.baseurl }}/{{ include.page.image | replace_first: "images/", "images/cards/" }}">
     </div>
   {% endif %}
   <div class="content">

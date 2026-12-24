@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: images/ee91a.jpg
+image: images/ee91a.webp
 title: Analog Autonomous Car
 permalink: projects/analog-car
 # All dates must be YYYY-MM-DD format!
@@ -12,7 +12,7 @@ labels:
 summary: An obstacle-avoiding robot with only analog circuitry.
 ---
 
-<img class="ui medium right floated rounded image" src="{{ site.baseurl }}/images/ee91a.jpg">
+<img class="ui medium right floated rounded image" src="{{ site.baseurl }}/images/ee91a.webp">
 
 Everyone has seen the Arduino robot that avoids obstacles with an ultrasonic sensor (I’ve built one too). How about one without any microprocessors? 
 

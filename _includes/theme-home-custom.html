@@ -1,8 +1,8 @@
 <!-- Home page design with small circular image bisecting card. -->
 
-{% assign essay_pages = site.pages | where: "type", "essay"  | where_exp: "page", "page.draft != true" %}
+{% assign publication_pages = site.pages | where: "type", "publication"  | where_exp: "page", "page.draft != true" %}
 {% assign project_pages = site.pages | where: "type", "project" | where_exp: "page", "page.draft != true" %}
-{% assign num_essays = essay_pages.size %}
+{% assign num_publications = publication_pages.size %}
 {% assign num_projects = project_pages.size %}
 
 <div style="height: 100%; margin-top: -75px" class="ui middle aligned grid ">
@@ -41,7 +41,7 @@
         <a href="{{ site.baseurl}}/projects/">
           <button class="ui basic button">Projects</button>
         </a>
-        <a href="{{ site.baseurl}}/essays/">
+        <a href="{{ site.baseurl}}/publications/">
           <button class="ui basic button">Publications</button>
         </a>
         <!--
@@ -61,7 +61,7 @@
   document.addEventListener("DOMContentLoaded", function() {
       var body = document.getElementsByTagName("body")[0];
       body.style.cssText =
-          'background: url("../images/background5.jpg");' +
+          'background: url("../images/background5.webp");' +
           'background-size: 1700px 1200px;' +
           'background-position: center;' +
           'background-repeat: no-repeat;';

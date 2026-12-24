@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: images/bifrost.jpg
+image: images/bifrost.webp
 title: Bifrost
 permalink: projects/bifrost
 # All dates must be YYYY-MM-DD format!
@@ -12,7 +12,7 @@ labels:
 summary: A controller board for WS2811-based individually-addressable LED strips with an Arduino Nano.
 ---
 
-<img class="ui medium right floated rounded image" src="{{ site.baseurl }}/images/bifrost.jpg">
+<img class="ui medium right floated rounded image" src="{{ site.baseurl }}/images/bifrost.webp">
 
 I am a devotee of aesthetics. 
 

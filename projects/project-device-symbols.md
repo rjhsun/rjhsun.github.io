@@ -19,7 +19,7 @@ KiCad is a fantastic piece of software, a wholly free and open source, full-feat
  
  This library has been useful for me in drawing schematics and other documentation for homework assignments and projects, such as this differential operational transconductance amplifier (OTA) design for the analog / mixed-signal IC design course at USC.
 
-<img class="ui image" src="{{ site.baseurl }}/images/ota.png">
+<img loading="lazy" class="ui image" src="{{ site.baseurl }}/images/ota.webp">
 <br/>
 
 Source: <a href="https://github.com/ElectronicToast/device-symbols"><i class="large github icon"></i>ElectronicToast/device-symbols</a>
