@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: images/firefly_front_crop.webp
+image: images/firefly.webp
 image_fit: contain
 title: Firefly
 permalink: projects/firefly
