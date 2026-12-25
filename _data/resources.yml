@@ -1,12 +1,14 @@
-# Cards on the Resources page. The newest date comes first.
 - title: Linear Circuits and Systems
   summary: Interactive visualizations of linear systems concepts
   url: /learn-linear-circuits-systems/
   image: images/linear-circuits-systems.webp
-  date: 2026-12-13
+
+- title: LTISysCalc
+  summary: Graphing calculator for LTI systems
+  url: /lti-sys-calc/
+  image: images/ltisyscalc.webp
 
 - title: NFLS
   summary: No Frills Logic Simulator
   url: /nfls/
   image: images/nfls.webp
-  date: 2026-12-22
