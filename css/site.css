@@ -269,19 +269,53 @@ a:hover {
 
 @media (min-width: 760px) {
   .home {
-    grid-template: auto / 1fr 1.1fr;
+    grid-template: auto / 1fr 1.6fr;
   }
 
   .intro {
-    --gap: clamp(28px, 5.6vh, 56px);
+    --gap: clamp(14px, 5.6vh - 22px, 56px);
     place-self: center;
     width: 100%;
     max-width: 780px;
-    padding: 32px clamp(28px, 5.5vw, 80px);
+    padding: 16px clamp(28px, 3.5vw, 56px);
   }
 }
 
-@media (min-width: 1200px) {
+/* Short screens, such as landscape tablets, fit everything without scrolling. */
+
+@media (min-width: 760px) and (max-height: 899px) {
+  .sections a {
+    min-height: 46px;
+  }
+}
+
+@media (min-width: 760px) and (max-height: 699px) {
+  .intro {
+    padding-block: 12px 8px;
+    line-height: 1.5;
+  }
+
+  .intro .summary {
+    margin-bottom: 14px;
+  }
+
+  .sections a {
+    min-height: 44px;
+  }
+}
+
+/* Large screens */
+
+@media (min-width: 1200px) and (min-height: 900px) {
+  .home {
+    grid-template-columns: 1fr 1.1fr;
+  }
+
+  .intro {
+    --gap: clamp(20px, 40vh - 341px, 56px);
+    padding: 32px clamp(28px, 5.5vw, 80px);
+  }
+
   .intro-name {
     gap: 24px;
   }
