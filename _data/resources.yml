@@ -12,3 +12,8 @@
   summary: No Frills Logic Simulator
   url: /nfls/
   image: images/nfls.webp
+
+- title: ScopeSim
+  summary: Interactive oscilloscope learning tool
+  url: /scope-sim/
+  image: images/scopesim.webp
