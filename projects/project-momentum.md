@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/momentum.webp
 title: Momentum
 permalink: projects/momentum

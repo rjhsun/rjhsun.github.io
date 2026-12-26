@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/io_board_v2.webp
 title: I/O Board
 permalink: projects/io-board

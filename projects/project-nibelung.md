@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/nibelung.webp
 title: Nibelung
 permalink: projects/nibelung

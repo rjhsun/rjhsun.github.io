@@ -1,8 +1,8 @@
 ---
-layout: projects
+layout: default
 title: Projects
 ---
-{% assign items = site.pages | where: "type", "project" | sort: "date" | reverse %}
+{% assign items = site.pages | where: "layout", "project" | sort: "date" | reverse %}
 <main class="page">
   <h1>Projects</h1>
   <div class="projects">

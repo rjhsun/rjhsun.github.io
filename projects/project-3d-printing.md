@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/3dprint-f1.webp
 title: 3D Printing
 permalink: projects/3d-printing

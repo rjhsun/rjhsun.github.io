@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/ar.webp
 title: AR Headset
 permalink: projects/ar

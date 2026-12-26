@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/jackrabbit.webp
 title: Jackrabbit
 permalink: projects/jackrabbit

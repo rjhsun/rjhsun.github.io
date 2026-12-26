@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/ee91a.webp
 title: Analog Autonomous Car
 permalink: projects/analog-car

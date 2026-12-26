@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/fulladder.png
 image_fit: contain
 title: KiCad Device Symbols

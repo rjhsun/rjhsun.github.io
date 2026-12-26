@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/triumph.webp
 title: Triumph
 permalink: projects/triumph

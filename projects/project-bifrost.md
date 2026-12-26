@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/bifrost.webp
 title: Bifrost
 permalink: projects/bifrost

@@ -2,6 +2,7 @@
 <html lang="en">
   {% include head.html %}
   <body>
+    {% unless page.url == "/" %}{% include header.html %}{% endunless %}
     {{ content }}
   </body>
 </html>

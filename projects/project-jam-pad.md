@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/jam-pad.webp
 title: Jam Pad
 permalink: projects/jam-pad

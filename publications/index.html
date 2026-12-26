@@ -1,8 +1,8 @@
 ---
-layout: publications
+layout: default
 title: Publications
 ---
-{% assign items = site.pages | where: "type", "publication" | sort: "date" | reverse %}
+{% assign items = site.pages | where: "layout", "publication" | sort: "date" | reverse %}
 <main class="page">
   <h1>Publications</h1>
   <div class="publications">

@@ -11,4 +11,3 @@ accent: "#d06800"  # Orange
 rouge-theme: igorpro
 
 markdown: kramdown
-include: [_data]

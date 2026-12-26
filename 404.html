@@ -1,9 +1,8 @@
 ---
 layout: default
 ---
-{% include header.html %}
-{% assign projects = site.pages | where: "type", "project" | sort: "title" %}
-{% assign publications = site.pages | where: "type", "publication" | sort: "date" | reverse %}
+{% assign projects = site.pages | where: "layout", "project" | sort: "title" %}
+{% assign publications = site.pages | where: "layout", "publication" | sort: "date" | reverse %}
 <main class="page article">
   <h1>Page not found</h1>
   <p>I'm sorry, that URL could not be found. Perhaps you were looking for one of the following:</p>

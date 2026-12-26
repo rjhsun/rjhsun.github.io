@@ -1,13 +1,11 @@
 ---
 layout: publication
-type: publication
 title:  A Portable Dual-Mode Pulse and Continuous-Wave Electron Paramagnetic Resonance Spectrometer using a Subharmonic Direct Conversion Receiver
 # All dates must be YYYY-MM-DD format!
 date: 2024-02-21
 labels:
   - Biosensor IC
   - 65nm
-summary: ISSCC 2024
 venue: IEEE ISSCC
 authors: J.-H. Sun, M. Rustom, T. D. Nguyen, J. Singh, P. Qin, and C. Sideris
 image: images/isscc-die.webp
@@ -20,8 +18,6 @@ image_height: 909
 **J.-H. Sun**, M. Rustom, T. D. Nguyen, J. Singh, P. Qin, and C. Sideris, IEEE International Solid-State Circuits Conference (ISSCC), Feb 2024.
 
 [Read on IEEE Xplore](https://ieeexplore.ieee.org/document/10454384/)
-
-<!--- split -->
 
 Electron paramagnetic resonance (EPR) is a powerful spectroscopic technique for the **direct detection and characterization of free radicals**. With high sensitivity and specificity, EPR is suited for a variety of uses, including applications in biomedical and life sciences as well as emerging quantum technologies.
 

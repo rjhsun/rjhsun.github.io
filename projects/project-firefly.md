@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/firefly.webp
 image_fit: contain
 title: Firefly

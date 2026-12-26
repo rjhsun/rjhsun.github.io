@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/keychains.webp
 title: PCB Keychains
 permalink: projects/keychains

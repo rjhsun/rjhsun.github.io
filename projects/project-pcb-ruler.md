@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/pcb-ruler.webp
 title: PCB Ruler
 permalink: projects/pcb-ruler

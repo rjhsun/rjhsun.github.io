@@ -2,8 +2,8 @@
 layout: default
 ---
 {% assign me = site.data.bio.basics %}
-{% assign projects = site.pages | where: "type", "project" | where_exp: "item", "item.draft != true" %}
-{% assign publications = site.pages | where: "type", "publication" | where_exp: "item", "item.draft != true" %}
+{% assign projects = site.pages | where: "layout", "project" | where_exp: "item", "item.draft != true" %}
+{% assign publications = site.pages | where: "layout", "publication" | where_exp: "item", "item.draft != true" %}
 <div class="home">
   <div class="home-photo">
     <img src="{{ site.baseurl }}/images/background5.webp" srcset="{{ site.baseurl }}/images/background5-800.webp 800w, {{ site.baseurl }}/images/background5-1280.webp 1280w, {{ site.baseurl }}/images/background5.webp 1920w" sizes="(min-width: 760px) max(48vw, 134vh), 100vw" alt="Close-up of circuit boards">

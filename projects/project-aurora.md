@@ -1,6 +1,5 @@
 ---
 layout: project
-type: project
 image: images/aurora-card.webp
 title: Aurora
 permalink: projects/aurora
