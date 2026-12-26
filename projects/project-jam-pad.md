@@ -22,6 +22,6 @@ The board utilizes the RP2040 microcontroller, and features hot-swap sockets for
 
 The firmware utilizes the [QMK](https://qmk.fm/) framework and supports [Vial](https://get.vial.today/), so the keys can be remapped from a computer using EEPROM emulation. 
 
-<img class="narrow" loading="lazy" src="{{ site.baseurl }}/images/jam-pad-board.webp" width="927" height="1600" alt="Jam Pad board without its case">
+<img loading="lazy" src="{{ site.baseurl }}/images/jam-pad-board.webp" width="1600" height="921" alt="Component side of the Jam Pad board">
 
 Source: <a href="https://github.com/b-gong/jam-pad">b-gong/jam-pad</a>
